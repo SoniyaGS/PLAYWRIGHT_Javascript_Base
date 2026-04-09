@@ -1,0 +1,64 @@
+{
+  "runs": [
+    {
+      "runId": "run-1775718211086",
+      "timestamp": "2026-04-09T07:03:31.086Z"
+    },
+    {
+      "runId": "run-1775722263683",
+      "timestamp": "2026-04-09T08:11:03.683Z"
+    }
+  ],
+  "tests": {
+    "[chromium] Orange_test_deleteUser.spec.js::test @sanity": [
+      {
+        "passed": true,
+        "duration": 32020,
+        "timestamp": "2026-04-09T07:04:06.927Z",
+        "runId": "run-1775718211086",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chrome] DemoWeb_login.spec.js::test": [
+      {
+        "passed": true,
+        "duration": 33782,
+        "timestamp": "2026-04-09T08:11:40.969Z",
+        "runId": "run-1775722263683",
+        "skipped": false,
+        "retry": 0
+      }
+    ]
+  },
+  "summaries": [
+    {
+      "runId": "run-1775718211086",
+      "timestamp": "2026-04-09T07:03:31.086Z",
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 35841,
+      "passRate": 100
+    },
+    {
+      "runId": "run-1775722263683",
+      "timestamp": "2026-04-09T08:11:03.683Z",
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 37285,
+      "passRate": 100
+    }
+  ],
+  "runFiles": {
+    "run-1775718211086": "./history-runs/run-1775718211086.json",
+    "run-1775722263683": "./history-runs/run-1775722263683.json"
+  }
+}

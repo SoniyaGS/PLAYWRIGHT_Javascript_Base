@@ -1,0 +1,82 @@
+{
+  "runId": "run-1775722263683",
+  "timestamp": "2026-04-09T08:11:03.683Z",
+  "tests": {
+    "[chrome] DemoWeb_login.spec.js::test": {
+      "testId": "[chrome] DemoWeb_login.spec.js::test",
+      "title": "test",
+      "file": "DemoWeb_login.spec.js",
+      "status": "passed",
+      "duration": 33782,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Launch browser",
+          "duration": 382,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create context",
+          "duration": 21,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 323,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/\"",
+          "duration": 3681,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('link', { name: 'Log in' })",
+          "duration": 528,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"sonad@abc.com\" getByRole('textbox', { name: 'Email:' })",
+          "duration": 93,
+          "category": "pw:api"
+        },
+        {
+          "title": "Pause",
+          "duration": 18630,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Fill \"Sona123\" getByRole('textbox', { name: 'Password:' })",
+          "duration": 2286,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: 'Log in' })",
+          "duration": 2444,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('link', { name: 'Log out' })",
+          "duration": 4664,
+          "category": "pw:api"
+        },
+        {
+          "title": "Close context",
+          "duration": 289,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Playwright_JS_Training\\test-results\\DemoWeb_login-test-chrome\\video.webm"
+        ],
+        "traces": [
+          "./traces/[chrome] DemoWeb_login.spec.js____test-trace-0.zip"
+        ],
+        "custom": []
+      }
+    }
+  }
+}

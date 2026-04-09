@@ -1,0 +1,28 @@
+[
+    {
+        
+        "Email":"sonad@abc.com",
+        "Password":"sona123",
+        "Exp_Result":"Logout"
+    },
+    {
+       "Email":"sonad@abc.com",
+        "Password":"",
+        "Exp_Result":"The credentials provided are incorrect"
+    },
+    {
+       "Email":"",
+        "Password":"sona123",
+        "Exp_Result":"No customer account found"
+    },
+    {
+        "Email":"sonad@a.com",
+        "Password":"sona123",
+        "Exp_Result":"The credentials provided are incorrect"
+    },
+    {
+       "Email":"",
+        "Password":"",
+        "Exp_Result":"No customer account found"
+    }
+]
