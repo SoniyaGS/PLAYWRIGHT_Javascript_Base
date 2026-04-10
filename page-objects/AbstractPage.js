@@ -32,7 +32,7 @@ export class AbstractPage {
   // This is related to CSV
   async readDataFromCSVFile(fileName) {
     // Reads the CSV file and returns the parsed data
-    const records = parse(readFileSync(fileName), {
+    const records = parse(fs.readFileSync(fileName), {
       columns: true,
       skip_empty_lines: true
     });
